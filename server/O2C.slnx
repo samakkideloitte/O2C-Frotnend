@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="O2C.Api/O2C.Api.csproj" />
+  <Project Path="O2C.Core/O2C.Core.csproj" />
+  <Project Path="O2C.Infrastructure/O2C.Infrastructure.csproj" />
+</Solution>

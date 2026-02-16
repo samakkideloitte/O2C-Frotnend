@@ -1,0 +1,6 @@
+@O2C.Api_HostAddress = http://localhost:5168
+
+GET {{O2C.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
